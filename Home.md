@@ -33,3 +33,33 @@ Welcome to the Appium_Selenium_Samples wiki!
         `System.out.println(driver.getPageSource());`
 `//	do web testing`
         `String myText = driver.findElement(By.cssSelector(".green_button")).getText();`
+
+
+
+
+Java code for automating hybrid apps:
+
+`// Switching to webview`
+
+`Set<String> contextNames = driver.getContextHandles();`
+
+`for (String contextName : contextNames) {`
+
+	`System.out.println(contextNames); //prints out something like [NATIVE_APP, WEBVIEW_<APP_PKG_NAME>]`
+
+`}`
+
+`driver.context(contextNames.toArray()[1]); // set context to WEBVIEW_<APP_PKG_NAME>`
+
+`//	do web testing`
+
+`String myText = driver.findElement(By.cssSelector(".green_button")).click();`
+
+`//	Switching back to NATIVE_APP`
+
+`driver.context("NATIVE_APP");`
+
+`// 	do more native testing if we want`
+
+ `driver.findElement(By.name("home")).click();`
+
