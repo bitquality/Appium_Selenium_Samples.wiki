@@ -1,6 +1,20 @@
 Welcome to the Appium_Selenium_Samples wiki!
 
 
+**Instructions for automating webview app**:
+
+Prerequisites:
+apk with setWebContentsDebuggingEnabled flag set to true,
+desktop chrome browser to inspect elements
+`Inspecting WEBVIEW elements of application:`
+
+`Refer link:https://developer.chrome.com/devtools/docs/remote-debugging#configure-webview`
+
+`Appium comes with built-in hybrid support via Chromedriver. Appium also uses Selendroid under the hood for webview support on devices older than 4.4. (In that case, you’ll want to specify "automationName": "selendroid" as a desired capability).`
+
+`Make sure setWebContentsDebuggingEnabled is set to true.`
+
+
 
 `        DesiredCapabilities cap = new DesiredCapabilities();`
         `cap.setCapability("deviceName","emulator-5554");//"3300555e39a14231");`
